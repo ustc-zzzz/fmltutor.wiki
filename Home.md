@@ -2,6 +2,12 @@
 
 Welcome to the fmltutor wiki!
 
+---
+
+教程已经往GitBook上迁移，请读者移步至链接<https://ustc-zzzz.gitbooks.io/fmltutor/content/>，这里的教程将保留三天（至2016年8月13日）后删除，同时作者会修改各处的教程链接。
+
+---
+
 **[蓝色](#)**的链接表示这部分已写完，**黑色**的文本表示正在填坑。。。
 
 如果该教程和源代码存在问题，可以通过电邮的方式：[zzzz@infstudio.net](mailto:%7a%7a%7a%7a@%6d%61%69%6c.%75%73%74%63.%65%64%75.%63%6e)，或者发送[GitHub Issue](https://github.com/ustc-zzzz/fmltutor/issues)。
